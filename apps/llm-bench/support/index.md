@@ -6,7 +6,7 @@ description: Support contact and reporting guidance for LLM Bench.
 
 # LLM Bench Support
 
-LLM Bench is an iOS developer tool for repeatable on-device GPU LLM benchmarking.
+LLM Bench is an iOS developer tool for benchmarking language models on your device.
 
 For app issues, purchase questions, general feedback, or feature requests, contact:
 
@@ -16,7 +16,7 @@ When reporting a benchmark or model issue, include:
 
 - Device model and iOS version.
 - App version and build number.
-- Runtime or model format involved, such as MLX, GGUF, or LiteRT-LM.
+- Runtime or model format involved, such as GGUF, MLX, ExecuTorch, LiteRT-LM, or Core ML.
 - Whether the issue happened during setup, model download/import, benchmark run, results review, export, or purchase.
 - Any safe diagnostics you are comfortable sharing.
 
