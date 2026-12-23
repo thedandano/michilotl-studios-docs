@@ -18,7 +18,7 @@ Your benchmark plans, prompts, answer checks, model responses, results and saved
 
 ## Model Files
 
-Model files you download or import are stored locally on your device. Downloads start only when you ask for them. They come from Hugging Face or from a file link you give. The site you download from receives your request, including your IP address, and handles it under its own privacy policy.
+Model files you download or import are stored locally on your device. Downloads start only when you ask for them. They come from Hugging Face or from a file link you give. When you open the Model Catalog, the app may also ask Hugging Face which other versions of your added models exist. The site you download from receives your request, including your IP address, and handles it under its own privacy policy.
 
 LLM Bench does not upload your model files.
 
