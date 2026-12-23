@@ -16,7 +16,7 @@ When reporting a benchmark or model issue, include:
 
 - Device model and iOS version.
 - App version and build number.
-- Runtime or model format involved, such as GGUF, MLX, ExecuTorch, or LiteRT-LM.
+- Runtime or model format involved, such as GGUF, MLX, or LiteRT-LM.
 - Whether the issue happened during setup, model download/import, benchmark run, results review, export, or purchase.
 - Any safe diagnostics you are comfortable sharing.
 
