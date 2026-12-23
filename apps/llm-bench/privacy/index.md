@@ -24,7 +24,7 @@ LLM Bench does not upload your model files.
 
 ## Usage Analytics
 
-LLM Bench sends limited usage analytics to PostHog, a service that processes this data for us. It is on by default. You can turn it off during the introduction or in Settings. When it is off, the app sends no usage events. The analytics software still contacts PostHog when the app starts, to fetch its own settings.
+LLM Bench sends limited usage analytics to PostHog, a service that processes this data for us. It is on by default. You can turn it off during the introduction or in Settings. Nothing is sent until you finish the introduction with analytics on. When it is off, the app does not contact PostHog.
 
 The data covers:
 
