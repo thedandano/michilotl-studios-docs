@@ -24,12 +24,13 @@ LLM Bench does not upload your model files.
 
 ## Usage Analytics
 
-LLM Bench sends limited usage analytics to PostHog, a service that processes this data for us. It is on by default. You can turn it off during the introduction or in Settings. Nothing is sent until you finish the introduction with analytics on. When it is off, the app does not contact PostHog.
+LLM Bench sends limited usage analytics to PostHog, a service that processes this data for us. It is on by default. You can turn it off during the introduction or in Settings. Nothing is sent until you finish the introduction with analytics on. When it is off, the app does not contact PostHog. Events not yet sent when you turn it off stay on your device and are sent only if you turn it on again.
 
 The data covers:
 
 - App activity, such as the app being installed, updated, opened or closed.
 - Actions in the app, such as finishing the introduction, seeing the purchase screen, buying or restoring Premium, starting or finishing a benchmark, and exporting results.
+- Models you download, by name: the model ID and file name.
 - Counts and categories, such as how many models and prompts a benchmark used, which plan was bought, and the type of a purchase error.
 - Basic device and app details, such as device model, operating system version, app version, language and time zone.
 - A random identifier for the app installation. It is not linked to your name, email address or Apple Account.
